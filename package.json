@@ -1,0 +1,14 @@
+{
+  "name": "4-lesson",
+  "version": "1.0.0",
+  "description": "",
+  "main": "1.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "os": "^0.1.2"
+  }
+}
